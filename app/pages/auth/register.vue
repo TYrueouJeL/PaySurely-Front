@@ -1,6 +1,6 @@
 <template>
   <div class="register-container">
-    <h1>Inscription</h1>
+    <h1 class="text-center">Inscription</h1>
     <form @submit.prevent="handleRegister" class="register-form">
       <div class="form-group">
         <label for="username">Nom d'utilisateur</label>
@@ -39,7 +39,7 @@
         {{ loading ? 'Inscription...' : "S'inscrire" }}
       </button>
 
-      <p class="text-center">Déjà un compte ?
+      <p class="text-center mt-6">Déjà un compte ?
         <a href="/auth/login" class="text-blue-600 hover:underline">Connectez-vous</a>
       </p>
     </form>

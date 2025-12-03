@@ -1,6 +1,6 @@
 <template>
   <div class="login-container">
-    <h1>Connexion</h1>
+    <h1 class="text-center">Connexion</h1>
     <form @submit.prevent="handleLogin" class="login-form">
       <div class="form-group">
         <label for="email">Email</label>
@@ -26,7 +26,7 @@
 
       <button type="submit">Se connecter</button>
 
-      <p class="text-center">Pas de compte ?
+      <p class="text-center mt-6">Pas de compte ?
         <a href="/auth/register" class="text-blue-600 hover:underline">Inscrivez-vous</a>
       </p>
     </form>

@@ -6,10 +6,6 @@
         <NuxtLink to="/" class="text-2xl font-semibold cursor-pointer">PaySurely</NuxtLink>
 
         <nav class="mt-2 flex items-center gap-4">
-          <NuxtLink to="/transactions" class="text-white hover:text-blue-300 px-2">
-            Transactions
-          </NuxtLink>
-
           <!-- BOUTON LOGOUT -->
           <button
               v-if="auth.user"
